@@ -179,6 +179,39 @@ article.post h2{margin-top:1.6em;}
         <a href="https://github.com/sepiaghost/lazarus-backdoor-detection" target="_blank" rel="noopener">&rarr; View on GitHub</a>
       </div>
     </div>
+    <div class="project-card" id="dp-synthetic-genomics">
+      <span class="eyebrow sub">privacy &amp; integrity</span>
+      <h3>Differentially Private Synthetic Genomic Data: Who Pays, and Can It Be Poisoned?</h3>
+      <p>
+        When genotype data is released as differentially private synthetic data, how much do
+        rare-disease subgroups lose, how much protection do they gain, and can an attacker poison
+        the data before release? Genotypes are simulated (5,000 people, 40 variants, 2% cases) with
+        allele frequencies taken from KOVA, the Korean Variant Archive, and synthesized with
+        class-conditional noisy histograms (Laplace mechanism). 30 repetitions per setting, 95%
+        confidence intervals.
+      </p>
+      <div class="stat-row">
+        <div class="stat"><span class="n">0.00</span><span class="l">case recall at &epsilon; = 0.5, while overall AUC is still 0.66</span></div>
+        <div class="stat"><span class="n">0.76 &rarr; 0.55</span><span class="l">rare-case recall, no privacy vs. &epsilon; = 8</span></div>
+        <div class="stat"><span class="n">0.01&ndash;0.04</span><span class="l">member vs. non-member AUC gap for a partial-knowledge attacker</span></div>
+        <div class="stat"><span class="n">~0.40</span><span class="l">spurious association from 40 poisoned records, at &epsilon; = 4&ndash;8 and with no privacy</span></div>
+      </div>
+      <p>
+        The headline: rare subgroups pay first, and DP protects individuals but not the integrity
+        of the release. Poisoning survived privacy at &epsilon; = 4 and 8 about as well as with no
+        privacy at all. The README lists the limits plainly: frequencies come from one 1.4 Mb stretch
+        of chromosome 1, genotypes are simulated with no linkage, and the attacker is a simple
+        naive-Bayes inference rather than a full membership-inference attack.
+      </p>
+      <div class="gene-tags">
+        <span class="gene-tag eps">DP synthetic data</span>
+        <span class="gene-tag col10a1">data poisoning</span>
+        <span class="gene-tag eps">KOVA allele frequencies</span>
+      </div>
+      <div class="card-links">
+        <a href="https://github.com/sepiaghost/dp-synthetic-genomics" target="_blank" rel="noopener">&rarr; View on GitHub</a>
+      </div>
+    </div>
     <div class="project-card">
       <span class="eyebrow sub">privacy</span>
       <h3>Differential Privacy for Genomic Data Sharing</h3>
@@ -240,7 +273,7 @@ article.post h2{margin-top:1.6em;}
       <span class="eyebrow sub">privacy &amp; fairness</span>
       <h3>Does DP-SGD Hurt Rare Cancer Subtypes?</h3>
       <p>
-        A follow-up to project 04. Tumor vs. normal is almost perfectly separable, so privacy noise
+        A follow-up to the DP deep learning project above. Tumor vs. normal is almost perfectly separable, so privacy noise
         barely shows there. This study asks a harder question: when a network classifies four PAM50
         breast cancer subtypes (821 TCGA-BRCA tumors), does DP-SGD cost every subtype the same?
         Ten random splits, privacy budgets from &epsilon; = 0.5 to 8, and a non-private baseline.
