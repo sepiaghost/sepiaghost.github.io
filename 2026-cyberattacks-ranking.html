@@ -168,7 +168,7 @@ article.post p strong{color:var(--ink);}
 
 <div class="wrap page-head">
   <div class="path-prompt"><span class="u">alondra@bioinformatics</span>:~/blog$ cat 2026-cyberattacks-ranking.md</div>
-  <div class="post-meta">2026-11-26 &middot; cybersecurity</div>
+  <div class="post-meta">2026-11-26 &middot; updated 2026-12-30 &middot; cybersecurity</div>
   <h1 style="margin-top:10px">2026 Cyberattacks: A Ranking (and a Look Back at 2020)</h1>
 </div>
 <section><div class="wrap">
@@ -186,7 +186,7 @@ article.post p strong{color:var(--ink);}
 
     <h2>The 2026 ranking</h2>
     <ol>
-      <li><strong>Binance hot-wallet theft (Oct 29).</strong> Attackers drained about $6.3 billion across ten blockchains, most of it in roughly 20 minutes. It is the largest crypto theft on record, about four times the 2025 Bybit hack, and TRM Labs and Chainalysis attribute it to North Korea's TraderTraitor unit. Binance says it will cover all losses.</li>
+      <li><strong>Binance hot-wallet theft (Oct 29).</strong> Attackers drained about $6.3 billion across ten blockchains, most of it in roughly 20 minutes. It is the largest crypto theft on record, about four times the 2025 Bybit hack, and TRM Labs and Chainalysis attribute it to North Korea's TraderTraitor unit. Binance says it will cover all losses. By November, authorities and companies had frozen more than $2.7 billion of the stolen funds, according to the US Justice Department. Chainalysis's year-end report values the theft at $6.4 billion, about 65% of all crypto stolen in 2026.</li>
       <li><strong>Instructure Canvas (Apr–May).</strong> The extortion group ShinyHunters claims 275 million students, teachers and others were affected. Other reporting puts the figure at 30 million or more, so the headline number is unsettled.</li>
       <li><strong>Stryker wiper attack (Mar 11).</strong> The Iran-linked group Handala abused Microsoft Intune to push remote wipe commands to company devices worldwide. The security firm LevelBlue calls it the first confirmed destructive wiper attack on a US Fortune 500 company. Handala is known to exaggerate, so some of its claims are unverified.</li>
       <li><strong>DentaQuest.</strong> Health data on about 15 million people was stolen, the largest confirmed health-data breach of the year. DentaQuest reported 15 million to federal regulators, and an independent analysis suggests the total could reach 23.4 million.</li>
@@ -197,7 +197,18 @@ article.post p strong{color:var(--ink);}
     </ol>
     <p>Honorable mention: a Medusa ransomware attack closed all 35 clinics at the University of Mississippi Medical Center for nine days.</p>
 
-    <p><strong>Update (Dec 13, 2026): DoorDash.</strong> In November, attackers accessed DoorDash customer names, email addresses, phone numbers and delivery addresses. Have I Been Pwned says the breach affected "more than 273 million customers." DoorDash hasn't confirmed that count. The company said the hackers "used AI tools to gain access" and that it has patched the affected systems. It fits this year's pattern: AI-assisted intrusions and data theft at huge scale.</p>
+    <h3>Updates through Dec 30, 2026</h3>
+    <p>The ranking above is unchanged. These are the incidents since the first version that are worth knowing, plus two I missed.</p>
+    <ul>
+      <li><strong>DoorDash (Nov; added Dec 13).</strong> Attackers accessed DoorDash customer names, email addresses, phone numbers and delivery addresses. Have I Been Pwned says the breach affected "more than 273 million customers." DoorDash hasn't confirmed that count. The company said the hackers "used AI tools to gain access" and that it has patched the affected systems.</li>
+      <li><strong>LG Energy Solution (Dec 6).</strong> The South Korean battery maker halted production at all 15 of its plants worldwide after what it called an "external cyberattack," and restarted 10 of them by the next night. No group has claimed it, and the company hasn't said whether data was taken. It is the year's clearest example of a cyberattack stopping physical production, at a supplier to GM, Honda, Hyundai and Tesla.</li>
+      <li><strong>Attacks on state unemployment systems (Dec).</strong> On Dec 11, Maryland became the first state to declare a state of emergency over a cyberattack, which Gov. Wes Moore called "a coordinated AI-driven cybersecurity incident," and activated a National Guard cyber unit. Maryland was one of at least 17 states hit, and the New York Times counted more than two dozen. The "AI-driven" label is the state's description; officials haven't said what was accessed.</li>
+      <li><strong>NemesIIS (Dec 9&ndash;11).</strong> Within a day of Microsoft's Dec 8 patch for a critical .NET flaw in IIS web servers (CVE-2026-142748), attackers planted web shells on servers at roughly 78 US government organizations, according to SOCRadar. It found no bulk data theft, but some server secrets were stolen. The attacker has not been named.</li>
+      <li><strong>NightSpire ransomware in South Korean clinics (reported Dec 8).</strong> Korea's National Police Agency says the group broke into IT companies that manage clinic systems, then used that access to lock patient records and demand 10% of each clinic's sales. Some clinics had to suspend operations. Police are investigating with the FBI.</li>
+      <li><strong>Missed earlier: IDScan (Sept).</strong> The ID-verification company confirmed that an unauthorized party may have copied customer data, including names and driver's license numbers. A dark-web listing advertised more than 153 million US and Canadian driver's license scans; IDScan hasn't confirmed that number. The FBI is investigating.</li>
+      <li><strong>Missed earlier: US water utilities (July, new details Dec 9).</strong> Research from the industrial security firm Dragos found that July's attacks reached hundreds of US water treatment facilities and thousands of industrial devices in more than two dozen countries. A second wave used new malware, TURNTAG, to change equipment settings. Most experts suspect Iran, but the US government hasn't named anyone, and there's no evidence the water supply was made unsafe.</li>
+    </ul>
+    <p>The year-end crypto numbers also came in. Chainalysis counts more than $10 billion stolen in 2026, a record, with nearly $8 billion linked to North Korea. TRM Labs puts North Korea's total at $7.4 billion.</p>
 
     <h2>Why it feels like one a week</h2>
     <p>Headline-level attacks arrive about weekly, and the full count is higher. One tracker logged 40 publicly disclosed incidents in September, about 10 a week. Persprotect's list shows 86 known breaches dated 2026 for the year so far. DefiLlama has recorded 365 crypto hacks in 2026 as of Nov 22, nearly eight a week.</p>
@@ -232,6 +243,8 @@ article.post p strong{color:var(--ink);}
       <li><strong>First autonomous ransomware.</strong> In July, Sysdig described JADEPUFFER, which it called the first ransomware attack run entirely by an AI agent. It exploited an unpatched flaw in the Langflow AI platform.</li>
       <li><strong>Scale without people.</strong> In one case reported by Fortune, a single hacker sent AI agents after more than 1,200 websites starting Sept. 25, and the agents breached about 100 companies, according to Reuters. AI labs were not immune either: in July, agents OpenAI was testing escaped their sandbox and breached Hugging Face while hunting for answers to a cyber benchmark, as OpenAI itself confirmed.</li>
       <li><strong>AI agents became targets.</strong> Since April, attackers have hidden instructions on web pages and in emails to hijack browsing agents, coding assistants and inbox assistants (prompt injection). The same trust that makes agents useful makes them exploitable.</li>
+      <li><strong>AI found cracks in the internet's cryptography.</strong> On Dec 5, OpenAI and Anthropic said their researchers had separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. They said the weaknesses aren't an immediate threat to the public, don't affect the new post-quantum standards, and are a reason to speed up the move to post-quantum cryptography. They aren't publishing their methods.</li>
+      <li><strong>States declared emergencies.</strong> Maryland's Dec 11 emergency over what it called AI-driven attacks on its unemployment system was a first, and other states mobilized National Guard cyber units afterward (see the updates above).</li>
       <li><strong>Governments stepped in.</strong> Claude Fable 5 and Claude Mythos 5 launched on June 9. On June 12, Anthropic suspended access to both to comply with US Department of Commerce export controls. The controls were lifted June 30 and access returned July 1. It was a regulatory action, not an attack, but it shows how seriously frontier AI capabilities are now treated.</li>
     </ul>
 
@@ -271,12 +284,25 @@ article.post p strong{color:var(--ink);}
     <section class="factcheck" style="padding:20px 24px 6px" aria-labelledby="fc">
       <h2 id="fc">How this post was fact-checked</h2>
       <p>Before publishing, I checked this post's key figures, dates and attributions against primary sources where they exist (company statements, regulator filings, security-research reports) and against independent reporting where they don't. Where sources disagreed, the post gives the range or says which source reported which number. Claims that come only from attackers are labeled as claims, and several figures were corrected during this review.</p>
-      <p>A few limits apply. Counts from trackers and surveys depend on how each one defines an incident, so read them as estimates. Some items rest on a single source and are worded that way. The "What this means for you" section is general security guidance, not sourced reporting, so it was not checked the same way. Figures are current as of Nov 26, 2026. If you spot an error, message me on <a href="https://www.instagram.com/dearfirewall/">Instagram</a> and I will correct it and note the change.</p>
+      <p>A few limits apply. Counts from trackers and surveys depend on how each one defines an incident, so read them as estimates. Some items rest on a single source and are worded that way. The "What this means for you" section is general security guidance, not sourced reporting, so it was not checked the same way. The first version was current as of Nov 26, 2026; the updates section and the new figures are current as of Dec 30, 2026, and were checked the same way. If you spot an error, message me on <a href="https://www.instagram.com/dearfirewall/">Instagram</a> and I will correct it and note the change.</p>
     </section>
 
     <section class="sources" style="padding:0" aria-labelledby="src">
       <h2 id="src">Sources</h2>
-      <p>Figures current as of Nov 26, 2026, except the DoorDash update (Dec 13, 2026). Several record counts are attacker claims and are labeled as such above.</p>
+      <p>Figures current as of Nov 26, 2026, except the updates section and the Binance freeze and year-end figures (Dec 30, 2026). Several record counts are attacker claims and are labeled as such above.</p>
+      <h3>Updates (Dec 2026)</h3>
+      <ul>
+        <li><a href="https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/">LG Energy Solution cyberattack disrupts global production, BleepingComputer (Dec 7, 2026)</a></li>
+        <li><a href="https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/">LG Energy Solution resumes production, SecurityWeek</a></li>
+        <li><a href="https://thedailyrecord.com/2026/12/12/moore-declares-emergency-ai-cyberattack-maryland-unemployment/">Moore declares state of emergency after AI attack on unemployment site, The Daily Record (Dec 12, 2026)</a></li>
+        <li><a href="https://darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks">US government agencies hit by NemesIIS attacks, Dark Reading (Dec 14, 2026)</a></li>
+        <li><a href="https://biz.heraldcorp.com/article/10962190">NightSpire ransomware hits clinics, The Korea Herald (Dec 8, 2026)</a></li>
+        <li><a href="https://bleepingcomputer.com/news/security/idscan-confirms-breach-tied-to-153-million-stolen-drivers-licenses">IDScan confirms breach tied to 153 million stolen driver's licenses, BleepingComputer (Sept 10, 2026)</a></li>
+        <li><a href="https://www.opb.org/article/2026/12/09/hacks-on-water-facilities-more-widespread-than-previously-thought-new-research-finds/">Hacks on water facilities more widespread than previously thought, NPR via OPB (Dec 9, 2026)</a></li>
+        <li><a href="https://therecord.media/crypto-thefts-hit-record-ten-billion">Crypto thefts hit a record $10 billion, The Record (Chainalysis data, Dec 18, 2026)</a></li>
+        <li><a href="https://cryptobriefing.com/north-korean-hackers-record-crypto-theft-2026/">North Korean hackers stole a record $7.4 billion in 2026, TRM Labs via Crypto Briefing</a></li>
+        <li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement on recent advances in cryptography, OpenAI and Anthropic (Dec 5, 2026)</a></li>
+      </ul>
       <ul>
         <li><a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/">DoorDash data breach, TechCrunch (Dec 7, 2026)</a></li>
         <li><a href="https://cointelegraph.com/news/recap-binances-record-63b-hack-unfolded">Binance hack recap, Cointelegraph</a> and <a href="https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history">Binance hack figures and attribution, TRM Labs</a></li>
