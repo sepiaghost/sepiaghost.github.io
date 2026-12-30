@@ -222,10 +222,11 @@ article.post h2{margin-top:1.6em;}
         <div class="stat"><span class="n">~0.998</span><span class="l">AUC held across the full ε range</span></div>
       </div>
       <p>
-        Rather than a clean textbook tradeoff curve, accuracy fluctuates non-monotonically across
-        epsilon values while AUC stays consistently high throughout — evidence that per-run training
-        variance, not privacy budget, dominates at this scale, and that DP-SGD preserves near-baseline
-        discriminative power even under tight privacy constraints.
+        AUC stays near 0.998 at every budget, but that says more about the task than about DP:
+        tumor and normal tissue are so different that the non-private model is already
+        near-perfect, leaving no room to see a cost. Each budget is a single run, and the README
+        lists open issues, including a possible patient overlap between train and test. The
+        follow-up below asks a harder question.
       </p>
       <div class="gene-tags">
         <span class="gene-tag eps">DP-SGD / Opacus</span>
