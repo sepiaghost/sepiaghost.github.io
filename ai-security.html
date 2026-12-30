@@ -180,23 +180,25 @@ article.post h2{margin-top:1.6em;}
       </div>
     </div>
     <div class="project-card">
-      <span class="eyebrow sub">privacy</span>
+      <span class="eyebrow sub">privacy &middot; teaching demo</span>
       <h3>Differential Privacy for Genomic Data Sharing</h3>
       <p>
-        Quantifies the privacy-utility tradeoff in genomic data release: implements the Laplace
-        mechanism across seven privacy budgets (ε = 0.1–10) on real RNA-seq data, then measures
-        both how much statistical accuracy is lost and how well a simulated membership-inference
-        attacker is actually defeated at each level.
+        My first differential-privacy project: a hands-on demo of the Laplace mechanism on a small
+        RNA-seq benchmark (airway, 8 samples) at seven privacy levels (ε = 0.1–10). It re-runs
+        differential expression on each noised dataset and runs a simple membership-inference game.
       </p>
       <div class="stat-row">
         <div class="stat"><span class="n">ε 0.1–10</span><span class="l">privacy levels tested</span></div>
-        <div class="stat"><span class="n">~0.50</span><span class="l">attack accuracy under noise (vs. 1.0 unprotected)</span></div>
+        <div class="stat"><span class="n">8</span><span class="l">samples in the benchmark dataset</span></div>
         <div class="stat"><span class="n">F1 &lt; 0.06</span><span class="l">DE-gene recovery, entire tested range</span></div>
       </div>
       <p>
-        The headline finding: privacy against re-identification is cheap to buy — even light noise
-        collapses attacker accuracy to chance — but preserving genuine scientific utility under
-        that same noise is hard, and doesn't improve smoothly as the privacy budget relaxes.
+        What it shows: with noise added to every count, recovery of the true differentially
+        expressed genes stays poor and doesn't improve smoothly as ε grows. The attack result is
+        an artifact of the setup (per-value ε with no composition across genes), and the README
+        explains why it should not be read as "privacy is cheap". The later
+        <a href="#dp-synthetic-genomics">synthetic-data project</a> revisits the question with
+        repeated runs and stated sensitivity.
       </p>
       <div class="gene-tags">
         <span class="gene-tag eps">Laplace mechanism</span>
